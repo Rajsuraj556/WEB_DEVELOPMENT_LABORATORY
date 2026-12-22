@@ -1,0 +1,60 @@
+
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Flexbox Layout */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Student Card */
+.card {
+    background-color: white;
+    width: 300px;
+    padding: 20px;
+    margin: 30px;
+    border: 2px solid black;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 2px 2px 10px gray;
+    transition: 0.3s;
+}
+
+/* Student Image */
+.card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 2px solid blue;
+}
+
+/* Heading */
+.card h2 {
+    color: navy;
+}
+
+/* Paragraph */
+.card p {
+    color: gray;
+    font-size: 16px;
+}
+
+/* Hover Effect */
+.card:hover {
+    background-color: lightyellow;
+    transform: scale(1.05);
+}
+
+/* Responsive Design */
+@media (max-width: 500px) {
+    .card {
+        width: 80%;
+        margin: 10px;
+    }
+}
